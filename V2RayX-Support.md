@@ -4,7 +4,7 @@
 
 ### 1.Overview
 
-V2RayX is a client for V2Ray/Shadowsocks/ShadowsocksR, can be used to protect your network traffic.
+V2RayX is a client for VMESS/Shadowsocks/ShadowsocksR, can be used to protect your network traffic.
 
 It's designed to simple and intelligent, free use, one click to start!
 
