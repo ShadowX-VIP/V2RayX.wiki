@@ -29,7 +29,7 @@ Features:
 
 ### 3.FAQ
 
-        Q:Is vmess protocol support websocket?
+​	Q:Is vmess protocol support websocket?
 
 ​	A:No, only support tcp for now.
 
