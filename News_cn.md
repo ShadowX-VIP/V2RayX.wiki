@@ -1,8 +1,7 @@
 
 
 #### 2020-04-01:Version2.0 release
-
-TestFlight地址：[https://testflight.apple.com/join/NPXTIpKa](https://testflight.apple.com/join/NPXTIpKa)
+此版本只在TestFlight发布，地址：[https://testflight.apple.com/join/NPXTIpKa](https://testflight.apple.com/join/NPXTIpKa)
 
 * VMESS增加WS+TLS模式
 * SS增加SimpleObfs
